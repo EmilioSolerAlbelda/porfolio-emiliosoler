@@ -20,26 +20,24 @@ h1, h2, h3, h4, h5, h6, .fw-bold {
   letter-spacing: -0.5px;
 }
 
-.text-primary-custom { color: var(--primary-color) !important; }
-.text-secondary-custom { color: var(--secondary-color) !important; }
+.text-primary-custom { color: var(--primary-color); }
+.text-secondary-custom { color: var(--secondary-color); }
 
-.hover-primary, .hover-secondary {
+/* --- Enlaces y Redes Sociales Optimizados --- */
+.social-links a {
   display: inline-block;
-  color: var(--text-muted) !important;
+  color: var(--text-muted);
+  transition: transform 0.2s ease-in-out, color 0.2s ease-in-out;
 }
 
-.hover-primary:hover {
-  color: var(--primary-color) !important;
+.social-links a:hover {
   transform: scale(1.15);
-  transition: all 0.2s ease-in-out;
 }
 
-.hover-secondary:hover {
-  color: var(--secondary-color) !important;
-  transform: scale(1.15);
-  transition: all 0.2s ease-in-out;
-}
+.social-links a.hover-primary:hover { color: var(--primary-color); }
+.social-links a.hover-secondary:hover { color: var(--secondary-color); }
 
+/* --- Componentes --- */
 .glass-header {
   background-color: rgba(71, 70, 77, 0.9);
   backdrop-filter: blur(10px);
@@ -51,10 +49,11 @@ h1, h2, h3, h4, h5, h6, .fw-bold {
   background-color: transparent;
   color: var(--text-main);
   border: 2px solid var(--primary-color);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: default;
 }
 
-.skill-badge-secondary {
-  background-color: transparent;
-  color: var(--text-main);
-  border: 2px solid var(--secondary-color);
+.skill-badge:hover {
+  background-color: rgba(194, 182, 54, 0.15); /* Fondo sutil al hacer hover */
+  transform: translateY(-2px);
 }
